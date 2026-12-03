@@ -1,0 +1,7 @@
+{
+  "name": "aisdk-reasoning-delimiter-repro",
+  "private": true,
+  "type": "module",
+  "scripts": { "repro": "node repro.mjs" },
+  "dependencies": { "ai": "7.0.188" }
+}
